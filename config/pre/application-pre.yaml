@@ -1,8 +1,11 @@
-# Env vars for the 'pre' environment — flat KEY: value pairs only.
-# Every key must also exist in every other env file (CI enforces parity).
-# NEVER put secrets here (keys ending _PASSWORD/_SECRET/_TOKEN/PRIVATE_KEY
-# fail CI) — those belong in the platform credential store.
+# ensemble-api env vars (pre) — flat KEY: value pairs only; parity across envs.
+# Secrets live in progmise/ensemble-api-secrets — never here.
+# TODO: GITHUB_CLIENT_ID is the OAuth App client id for this environment —
+# the one below is a placeholder until the env OAuth App exists.
 
-EXAMPLE_ENDPOINT: https://api-test.example.com/v1
-EXAMPLE_TTL_SECONDS: "3600"
-EXAMPLE_FEATURE_FLAG: "true"
+FRONTEND_URL: https://ensemble-ops.vercel.app
+ALLOWED_USERS: progmise
+SUPABASE_URL: https://ocnasenmskttxvrgxbco.supabase.co
+GITHUB_OWNER: progmise
+MANIFEST_REPO: progmise/ensemble-app-model
+GITHUB_CLIENT_ID: <env-oauth-app-client-id>
